@@ -18,7 +18,7 @@ For more suggestions see: [RAML Developers Design page](https://raml.org/develop
 | Documentation generator | Comment |
 | --- | --- |
 | [raml2html](https://www.npmjs.com/package/raml2html) | Generates static single-page HTML from a RAML definition. |
-| [api-console](https://github.com/mulesoft/api-console) | Generates dynamic single=page HTML from a RAML definition. Generates HUGE files. Can also serve the files. Allows dynamic requests to be send to a server. |  
+| [api-console](https://github.com/mulesoft/api-console) | Generates dynamic single-page HTML from a RAML definition. Generates HUGE files. Can also serve the files. Allows dynamic requests to be send to a server. |  
 
 For more suggestions see: [RAML Developers Documentation page](https://raml.org/developers/document-your-api).
 
