@@ -3,7 +3,7 @@
 | Deltares | FEWS | 1.0 | Production | Provider |
 | Deltares | FEWS | 2.0 | Pre-Production | Provider |
 | EcoSys | AquaDesk | 1.0 | Production | Provider |
-| EcoSys | HHNK CrisisPortal | 2.0 | Pre-Production | Consumer/Provider |
+| EcoSys | HHNK CrisisPortal | 2.0 | Pilot | Consumer/Provider |
 | HKV | Continu Inzicht | 2.0 | Development | Consumer/Provider |
 | Hydrologic | HydroNet | 1.0 | Production | Provider |
 | Hydrologic | HydroNet | 2.0 | Pre-Production | Provider |
