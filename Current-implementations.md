@@ -7,9 +7,9 @@
 | HKV | Continu Inzicht | 2.0 | Development | Consumer/Provider |
 | Hydrologic | HydroNet | 1.0 | Production | Provider |
 | Hydrologic | HydroNet | 2.0 | Pre-Production | Provider |
+| Kisters | WISKI | 2.0 | Pre-Production | Provider |
 | Nelen & Schuurmans | Lizard | 1.0 | Production | Provider |
-| Nelen & Schuurmans | Lizard | 2.0 | Pre-Production | Provider |
-| Rijkswaterstaat/VORtech | Matroos | 2.0 | Pre-Production | Provider |
+| Nelen & Schuurmans | Lizard | 2.0 | Production | Provider |
+| Rijkswaterstaat/VORtech | Matroos | 2.0 | Production | Provider |
 | Rijkswaterstaat/IBM | MKK-DL | 2.0 | Pre-Production  | Provider |
 | Rijkswaterstaat/ThermoFischer | SampleManager | 1.0 | Pre-Production | Consumer/Provider |
-| Van Oord | Golfboei-metingen | 2.0 | Development | Provider |
